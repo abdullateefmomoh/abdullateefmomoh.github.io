@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abdullateef Onimisi Momoh — Biomedical Engineer</title>
+<meta name="description" content="Biomedical engineer designing, 3D-printing and field-testing low-cost medical hardware for resource-constrained health systems. B.Eng, University of Ilorin. Seeking MSc/PhD positions for 2027 entry.">
+<meta name="author" content="Abdullateef Onimisi Momoh">
+<meta property="og:title" content="Abdullateef Onimisi Momoh — Biomedical Engineer">
+<meta property="og:description" content="I design, 3D-print and field-test low-cost medical hardware for resource-constrained health systems.">
+<meta property="og:type" content="profile">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#FBF9F6; --panel:#F3EFE9; --ink:#17171B; --ink-2:#4A4A52; --ink-3:#7A7A84;
+  --accent:#B4441F; --accent-soft:#F0E0D7; --rule:#E2DCD3;
+  --serif:'Newsreader',Georgia,'Times New Roman',serif;
+  --sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+  --maxw:1080px; --text:720px;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --paper:#111113; --panel:#1A1A1E; --ink:#EAE7E2; --ink-2:#ABA9A4; --ink-3:#787680;
+    --accent:#E07B4C; --accent-soft:#2E211A; --rule:#2A2A2F;
+  }
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.65;
+     -webkit-font-smoothing:antialiased;font-feature-settings:"kern","liga"}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.15;letter-spacing:-0.01em}
+
+/* NAV */
+nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--paper) 88%,transparent);
+    backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--rule)}
+nav .wrap{display:flex;align-items:baseline;justify-content:space-between;height:58px;gap:24px}
+.brand{font-family:var(--serif);font-size:1.05rem;font-weight:600;text-decoration:none;white-space:nowrap}
+.navlinks{display:flex;gap:26px;font-size:.84rem;letter-spacing:.02em}
+.navlinks a{text-decoration:none;color:var(--ink-2);padding-bottom:2px;border-bottom:1px solid transparent;transition:.18s}
+.navlinks a:hover,.navlinks a.on{color:var(--accent);border-color:var(--accent)}
+@media(max-width:700px){.navlinks{display:none}}
+
+/* HERO */
+header.hero{padding:76px 0 64px;border-bottom:1px solid var(--rule)}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:end}
+.eyebrow{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:18px}
+h1{font-size:clamp(2.5rem,6vw,3.9rem);margin-bottom:22px}
+.lead{font-family:var(--serif);font-size:clamp(1.25rem,2.4vw,1.6rem);line-height:1.42;color:var(--ink);max-width:19em;margin-bottom:22px}
+.lead em{font-style:italic;color:var(--accent)}
+.sub{color:var(--ink-2);font-size:.98rem;max-width:34em;margin-bottom:26px}
+.status{display:inline-flex;align-items:center;gap:9px;background:var(--accent-soft);color:var(--accent);
+        border-radius:999px;padding:7px 16px;font-size:.82rem;font-weight:600;margin-bottom:28px}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--accent);flex:none}
+.actions{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:10px 18px;border-radius:7px;font-size:.88rem;font-weight:500;text-decoration:none;transition:.18s;border:1px solid var(--rule)}
+.btn.primary{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.btn.primary:hover{background:var(--accent);border-color:var(--accent)}
+.btn.ghost:hover{border-color:var(--accent);color:var(--accent)}
+.portrait{position:relative}
+.portrait .plate{background:linear-gradient(170deg,var(--panel),color-mix(in srgb,var(--accent-soft) 60%,var(--panel)));
+  border-radius:4px 4px 120px 4px;aspect-ratio:3/3.4;display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
+.portrait img{width:104%;display:block;filter:saturate(1.02)}
+@media(max-width:820px){.hero-grid{grid-template-columns:1fr;gap:36px}.portrait{max-width:300px}}
+
+/* SECTIONS */
+section{padding:64px 0;border-bottom:1px solid var(--rule)}
+.sechead{display:flex;align-items:baseline;gap:14px;margin-bottom:30px}
+.secnum{font-family:var(--serif);font-size:.86rem;color:var(--accent);font-weight:600;letter-spacing:.06em}
+h2{font-size:clamp(1.6rem,3.4vw,2.1rem)}
+.prose{max-width:var(--text)}
+.prose p{margin-bottom:17px;color:var(--ink-2)}
+.prose p strong{color:var(--ink);font-weight:600}
+
+/* FOCUS */
+.focus{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:8px;overflow:hidden;margin-top:34px}
+.focus div{background:var(--paper);padding:22px}
+.focus h3{font-size:1.02rem;margin-bottom:7px}
+.focus p{font-size:.86rem;color:var(--ink-3);line-height:1.55}
+.focus .tag{font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:600;display:block;margin-bottom:9px}
+@media(max-width:760px){.focus{grid-template-columns:1fr}}
+
+/* PROJECT */
+.proj{margin-bottom:68px}
+.proj:last-child{margin-bottom:0}
+.proj-head{display:flex;align-items:baseline;gap:13px;flex-wrap:wrap;margin-bottom:5px}
+.proj-head h3{font-size:clamp(1.3rem,2.8vw,1.65rem)}
+.pnum{font-family:var(--serif);color:var(--accent);font-size:.9rem;font-weight:600}
+.meta{font-size:.82rem;color:var(--ink-3);margin-bottom:22px;letter-spacing:.01em}
+.figs{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:24px 0;align-items:start}
+.figs.one{grid-template-columns:1fr;max-width:860px}
+figure{background:var(--panel);border:1px solid var(--rule);border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
+figure img{width:100%;display:block;aspect-ratio:4/3;object-fit:cover;object-position:center}
+figure.contain{background:#fff}
+figure.contain img{object-fit:contain;padding:10px}
+.figs.one img{aspect-ratio:auto;object-fit:contain}
+figcaption{font-size:.74rem;color:var(--ink-3);padding:9px 13px;border-top:1px solid var(--rule);background:var(--paper)}
+@media(max-width:700px){.figs{grid-template-columns:1fr}}
+.block{max-width:var(--text)}
+.block h4{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);font-weight:600;margin:20px 0 7px;font-family:var(--sans)}
+.block p{color:var(--ink-2);font-size:.96rem}
+.specs{display:flex;flex-wrap:wrap;gap:0;border:1px solid var(--rule);border-radius:8px;overflow:hidden;margin:22px 0;max-width:var(--text)}
+.specs div{flex:1 1 140px;padding:16px 18px;border-right:1px solid var(--rule)}
+.specs div:last-child{border-right:none}
+.specs .v{font-family:var(--serif);font-size:1.5rem;color:var(--accent);line-height:1.1}
+.specs .k{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin-top:5px}
+.note{border-left:2px solid var(--accent);padding:3px 0 3px 16px;margin:20px 0;max-width:var(--text)}
+.note p{font-size:.9rem;color:var(--ink-2)}
+.outcome{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.pill{font-size:.78rem;background:var(--panel);border:1px solid var(--rule);border-radius:999px;padding:5px 13px;color:var(--ink-2)}
+.pill.win{background:var(--accent-soft);border-color:transparent;color:var(--accent);font-weight:600}
+
+/* LISTS */
+.rows{max-width:var(--text)}
+.row{display:grid;grid-template-columns:118px 1fr;gap:22px;padding:19px 0;border-top:1px solid var(--rule)}
+.row:first-child{border-top:none}
+.when{font-size:.8rem;color:var(--ink-3);padding-top:3px;letter-spacing:.01em}
+.what h3{font-size:1.02rem;margin-bottom:2px}
+.where{font-size:.84rem;color:var(--accent);margin-bottom:7px}
+.what p{font-size:.9rem;color:var(--ink-2)}
+.what a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent-soft)}
+.what a:hover{border-color:var(--accent)}
+@media(max-width:620px){.row{grid-template-columns:1fr;gap:4px}}
+
+.cite{font-size:.92rem;color:var(--ink-2);max-width:var(--text);line-height:1.6}
+.cite .t{color:var(--ink);font-style:italic}
+.doi{font-size:.78rem;color:var(--ink-3);margin-top:6px;font-variant-numeric:tabular-nums}
+
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;max-width:var(--text);margin-top:8px}
+.skills h4{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);font-weight:600;margin-bottom:7px;font-family:var(--sans)}
+.skills p{font-size:.92rem;color:var(--ink-2)}
+@media(max-width:620px){.skills{grid-template-columns:1fr}}
+
+.awards{max-width:var(--text);list-style:none}
+.awards li{padding:11px 0;border-top:1px solid var(--rule);font-size:.94rem;color:var(--ink-2);display:flex;gap:14px}
+.awards li:first-child{border-top:none}
+.awards .yr{color:var(--ink-3);font-size:.82rem;flex:none;width:46px;padding-top:2px}
+
+/* CONTACT */
+#contact{border-bottom:none}
+.ctawrap{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:40px;max-width:var(--text)}
+.ctawrap h2{margin-bottom:14px}
+.ctawrap p{color:var(--ink-2);font-size:.96rem;margin-bottom:22px}
+footer{border-top:1px solid var(--rule);padding:26px 0;font-size:.8rem;color:var(--ink-3);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+.rv{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">A. O. Momoh</a>
+    <div class="navlinks">
+      <a href="#direction">Direction</a>
+      <a href="#work">Work</a>
+      <a href="#writing">Writing</a>
+      <a href="#experience">Experience</a>
+      <a href="#background">Background</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Biomedical Engineer · Ilorin, Nigeria</div>
+      <h1>Abdullateef<br>Onimisi Momoh</h1>
+      <p class="lead">I design, 3D-print and field-test <em>low-cost medical hardware</em> for resource-constrained health systems.</p>
+      <p class="sub">B.Eng. Biomedical Engineering, University of Ilorin. I take devices from CAD to a working prototype that can be held.</p>
+      <div class="status"><span class="dot"></span> Seeking MSc / PhD positions for 2027 entry</div>
+      <div class="actions">
+        <a class="btn primary" href="mailto:momohonimisi26@gmail.com">Email me</a>
+        <a class="btn ghost" href="cv.pdf" target="_blank" rel="noopener">Curriculum Vitae</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/abdullateef-momoh/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn ghost" href="https://medium.com/@momohonimisi26" target="_blank" rel="noopener">Medium</a>
+      </div>
+    </div>
+    <div class="portrait">
+      <div class="plate"><img src="assets/headshot.png" alt="Portrait of Abdullateef Onimisi Momoh"></div>
+    </div>
+  </div>
+</header>
+
+<section id="direction" class="rv">
+  <div class="wrap">
+    <div class="sechead"><span class="secnum">01</span><h2>Where I want to work</h2></div>
+    <div class="prose">
+      <p>My work sits where <strong>medical device design</strong> meets <strong>additive manufacturing</strong>. Over the past two years I have taken two devices from a blank CAD window to hardware that runs: an assistive robot that carries medication across a ward, and a sensor-to-dashboard pipeline for monitoring vaccine storage temperature.</p>
+      <p>I am now extending that foundation toward <strong>medical imaging systems</strong> and data-driven device intelligence. I have worked hands-on with hospital imaging and diagnostic equipment, and I am currently building the data science groundwork needed to move from instrumenting devices to interpreting what they measure.</p>
+    </div>
+    <div class="focus">
+      <div><span class="tag">Core</span><h3>Medical Device Design</h3><p>Mechanical design, instrumentation and embedded sensing for clinical environments — from requirement to tested prototype.</p></div>
+      <div><span class="tag">Core</span><h3>Additive Manufacturing</h3><p>FDM process design, rapid prototyping and modular fabrication as a route to affordable, locally producible medical hardware.</p></div>
+      <div><span class="tag">Emerging</span><h3>Medical Imaging Systems</h3><p>Imaging hardware and the data it produces. Currently developing the computational foundation to work in this area seriously.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="work" class="rv">
+  <div class="wrap">
+    <div class="sechead"><span class="secnum">02</span><h2>Selected work</h2></div>
+
+    <article class="proj">
+      <div class="proj-head"><span class="pnum">01</span><h3>3D-Printed Assistive Medical Robot</h3></div>
+      <div class="meta">2024 – 2025 · Team lead, 3 researchers · University of Ilorin · First author &amp; conference presenter</div>
+
+      <div class="figs">
+        <figure class="contain"><img src="assets/robot-cad.jpg" alt="Fusion 360 CAD model of the assistive medical robot"><figcaption>Design — modular chassis and dispensing compartment, Fusion 360</figcaption></figure>
+        <figure><img src="assets/robot-built.jpg" alt="The fabricated 3D-printed assistive medical robot"><figcaption>Fabricated — FDM-printed PLA, assembled and instrumented</figcaption></figure>
+      </div>
+
+      <div class="block">
+        <h4>Problem</h4>
+        <p>The WHO estimates that around half of patients with chronic conditions do not take their medication as prescribed, and in sub-Saharan Africa non-adherence exceeds that even for basic hypertension treatment. Automated dispensing systems address this — but their cost and manufacturing complexity put them out of reach of the clinics and homes that need them most.</p>
+
+        <h4>Approach</h4>
+        <p>I led a three-person team through the full build. We designed a modular chassis, dispensing compartment and actuator mounts, then fabricated them using fused deposition modelling in PLA. Print parameters — layer height, infill density, print orientation — were selected systematically to trade structural strength against production time, and component placement was optimised for vibration reduction and operational stability.</p>
+      </div>
+
+      <div class="specs">
+        <div><div class="v">7.76 kg</div><div class="k">Total mass</div></div>
+        <div><div class="v">2 kg</div><div class="k">Payload</div></div>
+        <div><div class="v">0.5 m/s</div><div class="k">Indoor nav speed</div></div>
+        <div><div class="v">PLA</div><div class="k">FDM, modular</div></div>
+      </div>
+
+      <div class="block">
+        <h4>Result</h4>
+        <p>A working platform that demonstrates low-cost additive manufacturing can produce scalable assistive robotics for healthcare settings where imported systems are not an option. Testing covered structural rigidity, mobility performance and assembly repeatability.</p>
+      </div>
+
+      <div class="outcome">
+        <span class="pill win">1st place — Engineering Project Exhibition 2026</span>
+        <span class="pill">Exhibited, Kwara State Digital Health Summit 2025</span>
+        <span class="pill">Presented, FETiCON 2026</span>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div class="proj-head"><span class="pnum">02</span><h3>AFROVAX — Vaccine Cold-Chain Monitor</h3></div>
+      <div class="meta">2025 · Sole developer · University of Ilorin</div>
+
+      <div class="figs one">
+        <figure><img src="assets/afrovax-db.jpg" alt="Supabase table showing logged temperature readings from the ESP32 sensor node"><figcaption>Logged sensor readings in the Postgres backend, with public read policy and real-time API</figcaption></figure>
+      </div>
+
+      <div class="block">
+        <h4>Problem</h4>
+        <p>Vaccine potency depends on storage held between 2 and 8 °C. Where grid power is unreliable, excursions outside that window happen — and often go unnoticed until the vaccines have already failed.</p>
+
+        <h4>Approach</h4>
+        <p>I built the full stack: an ESP32 sensor node writing to a Supabase Postgres backend with row-level security policies, a real-time web interface, and Python-based alerting to flag readings outside the safe window. The schema went through two iterations as the device-identification and logging requirements became clearer.</p>
+      </div>
+
+      <div class="note">
+        <p><strong>Status, stated plainly:</strong> the pipeline is built and was validated end-to-end in a ten-day ambient bench run in July 2025 — sensor to database to interface to alert. It has <em>not</em> yet been validated in actual 2–8 °C cold storage. Running it in a working vaccine refrigerator, and analysing the excursion data it produces, is the next step and the one I am most interested in.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="writing" class="rv">
+  <div class="wrap">
+    <div class="sechead"><span class="secnum">03</span><h2>Publication &amp; writing</h2></div>
+    <div class="rows">
+      <div class="row">
+        <div class="when">2026</div>
+        <div class="what">
+          <h3>Conference paper</h3>
+          <div class="where">FETiCON 2026 · Faculty of Engineering &amp; Technology International Conference</div>
+          <p class="cite"><strong>A. O. Momoh</strong>, S. A. Yahaya, I. O. Muniru, S. Saminu, O. A. Yinusa &amp; K. O. Arowosegbe. <span class="t">Design and Fabrication of a 3D-Printed Assistive Medical Robot for Medication Delivery and Remote Mobility.</span> FETiCON Proceedings, 4(2), 227–233, 2026. ISSN 3121-6528. First author and presenter.</p>
+          <p class="doi">DOI 10.63748/rqnhwq10 · <a href="https://proceedings.feticon.com.ng/index.php/feticon/article/view/146" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent-soft)">View published paper →</a></p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="when">Feb 2026</div>
+        <div class="what">
+          <h3>The Role of Additive Manufacturing in Localizing Medical Device Production</h3>
+          <div class="where">Medium</div>
+          <p><a href="https://medium.com/@momohonimisi26" target="_blank" rel="noopener">Read on Medium →</a></p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="when">Feb 2026</div>
+        <div class="what">
+          <h3>Understanding ISO 13485: A Framework for Quality Management in Medical Device Design</h3>
+          <div class="where">Medium</div>
+          <p><a href="https://medium.com/@momohonimisi26" target="_blank" rel="noopener">Read on Medium →</a></p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="when">Jan 2026</div>
+        <div class="what">
+          <h3>Is Bioinformatics the Missing Link in Nigeria's Biomedical Industry?</h3>
+          <div class="where">Medium</div>
+          <p><a href="https://medium.com/@momohonimisi26" target="_blank" rel="noopener">Read on Medium →</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="rv">
+  <div class="wrap">
+    <div class="sechead"><span class="secnum">04</span><h2>Experience</h2></div>
+    <div class="rows">
+      <div class="row">
+        <div class="when">2026</div>
+        <div class="what">
+          <h3>Programs Associate</h3>
+          <div class="where">Ilorin Innovation Hub</div>
+          <p>Facilitated an Embedded Systems Training Program for a cohort of 20 — 18 completed and shipped working projects, a 90% completion rate. Planned and ran on-site innovation programs end to end.</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="when">Dec 2024 –<br>Jul 2025</div>
+        <div class="what">
+          <h3>Undergraduate Research Assistant</h3>
+          <div class="where">Dept. of Biomedical Engineering, University of Ilorin</div>
+          <p>Led a three-member team designing and fabricating the 3D-printed assistive medical robot, concept through prototype. Built the AFROVAX temperature-monitoring application. Supported academic staff with literature reviews and technical reporting across two medical device R&amp;D activities.</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="when">Mar –<br>Jul 2025</div>
+        <div class="what">
+          <h3>Advanced Level Physics Instructor</h3>
+          <div class="where">Pythagoras Advanced Studies</div>
+          <p>Taught quantum theory, wave–particle duality and optics to 25 pre-university students, including three laboratory sessions on optics and ray tracing.</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="when">Apr –<br>Sep 2024</div>
+        <div class="what">
+          <h3>Biomedical Engineering Intern</h3>
+          <div class="where">University of Ilorin Teaching Hospital</div>
+          <p>Assembly, inspection, troubleshooting and repair of medical devices across four equipment categories in the hospital biomedical workshop. Worked with ECG department staff on device operation and fault diagnosis, and on maintenance at the hospital oxygen plant.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="background" class="rv">
+  <div class="wrap">
+    <div class="sechead"><span class="secnum">05</span><h2>Background</h2></div>
+    <div class="rows" style="margin-bottom:34px">
+      <div class="row">
+        <div class="when">2019 – 2025</div>
+        <div class="what">
+          <h3>B.Eng. Biomedical Engineering</h3>
+          <div class="where">University of Ilorin, Nigeria</div>
+          <p>Second Class Upper, 4.21 / 5.00. Coursework in medical imaging systems, biomedical instrumentation, biomechanics, control systems, nanomedicine, bioinformatics and biomedical engineering design.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="skills">
+      <div><h4>Programming &amp; data</h4><p>Python · MATLAB · Git · NumPy, Pandas, SciPy, Matplotlib</p></div>
+      <div><h4>Design &amp; fabrication</h4><p>Fusion 360 · FDM 3D printing &amp; print-parameter optimisation · Embedded systems (ESP32) · Adobe After Effects</p></div>
+      <div><h4>Laboratory &amp; clinical</h4><p>Medical device setup, calibration, prototyping and troubleshooting · Hospital equipment maintenance</p></div>
+      <div><h4>Currently learning</h4><p>Data science, as groundwork toward machine learning for medical devices and imaging</p></div>
+    </div>
+
+    <ul class="awards" style="margin-top:38px">
+      <li><span class="yr">2026</span><span><strong>First place</strong>, Engineering Project Exhibition (EPEX) — 3D-Printed Assistive Medical Robot</span></li>
+      <li><span class="yr">2026</span><span>Introduction to the Biology of Cancer — Johns Hopkins University</span></li>
+      <li><span class="yr">2025</span><span>Second place, Ilorin Innovation Hub Hackathon</span></li>
+      <li><span class="yr">2023</span><span>Named among the 50 Most Reputable Students, Faculty of Engineering, University of Ilorin</span></li>
+    </ul>
+
+    <p style="max-width:720px;margin-top:26px;font-size:.9rem;color:var(--ink-3)">
+      Leadership: President, National Association of Ebira Students (2024–25) · Chairman, Electoral Committee, National Association of Biomedical Engineering Students (2024–25). Member, Nigerian Society of Engineers.
+    </p>
+  </div>
+</section>
+
+<section id="contact" class="rv">
+  <div class="wrap">
+    <div class="ctawrap">
+      <div class="sechead"><span class="secnum">06</span><h2>Get in touch</h2></div>
+      <p>I am looking for MSc and PhD positions starting in 2027, in medical device design, additive manufacturing for healthcare, or medical imaging systems. If you supervise work in any of these areas, I would be glad to hear from you — and happy to send the full paper, CAD files or build documentation for anything above.</p>
+      <div class="actions">
+        <a class="btn primary" href="mailto:momohonimisi26@gmail.com">momohonimisi26@gmail.com</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/abdullateef-momoh/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn ghost" href="cv.pdf" target="_blank" rel="noopener">Download CV</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap" style="display:flex;justify-content:space-between;width:100%;flex-wrap:wrap;gap:10px">
+    <span>© 2026 Abdullateef Onimisi Momoh</span>
+    <span>Ilorin, Kwara State, Nigeria</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var rv=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+    },{rootMargin:'0px 0px -8% 0px',threshold:.06});
+    rv.forEach(function(el){io.observe(el)});
+  } else { rv.forEach(function(el){el.classList.add('in')}); }
+
+  var secs=[].slice.call(document.querySelectorAll('section[id]'));
+  var links=[].slice.call(document.querySelectorAll('.navlinks a'));
+  function sync(){
+    var y=window.scrollY+120, cur=null;
+    secs.forEach(function(s){ if(s.offsetTop<=y) cur=s.id; });
+    links.forEach(function(a){ a.classList.toggle('on', a.getAttribute('href')==='#'+cur); });
+  }
+  window.addEventListener('scroll',sync,{passive:true}); sync();
+})();
+</script>
+</body>
+</html>
